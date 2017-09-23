@@ -1,3 +1,5 @@
+Use imagemagick to create a tiled pattern, with the images offset slightly to produce a diagonal pattern. 
+
 ```
 convert -colors 32 -extent 600x600 -background none ramen.svg ramen.png
 
